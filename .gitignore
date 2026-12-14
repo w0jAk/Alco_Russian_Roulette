@@ -1,0 +1,22 @@
+# FreeCAD
+*.FCStd1
+*.FCBak
+*.bak
+*.autosave
+
+# Temporary files
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# PlatformIO
+.pio/
+
+# Operating system
+.DS_Store
+Thumbs.db
